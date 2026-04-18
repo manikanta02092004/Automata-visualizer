@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root {
+  --bg-main: #07101d;
+  --bg-deep: #030813;
+  --panel-strong: rgba(12, 20, 35, 0.84);
+  --panel-soft: rgba(255, 255, 255, 0.04);
+  --panel-selected: linear-gradient(135deg, rgba(41, 178, 255, 0.22), rgba(21, 109, 176, 0.18));
+  --input-bg: rgba(6, 12, 22, 0.8);
+  --border-soft: rgba(156, 177, 210, 0.16);
+  --border-strong: rgba(94, 204, 255, 0.36);
+  --text-main: #f5f8ff;
+  --text-muted: #9fafcb;
+  --text-dim: #7484a2;
+  --accent-cyan: #31c4ff;
+  --accent-emerald: #52e6a4;
+  --accent-amber: #ffcb62;
+  --accent-coral: #ff6a7a;
+  --accent-violet: #9e8cff;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(49, 196, 255, 0.12), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(82, 230, 164, 0.12), transparent 26%),
+    linear-gradient(180deg, #0a1526 0%, #050a14 100%);
+  color: var(--text-main);
+  font-family: "Segoe UI", "Helvetica Neue", "Trebuchet MS", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.control-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 18px;
+  background: transparent;
+}
+
+.control-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background:
+    linear-gradient(90deg, rgba(49, 196, 255, 0.92), rgba(82, 230, 164, 0.65)),
+    rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(173, 204, 229, 0.14);
+}
+
+.control-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -6px;
+  height: 18px;
+  width: 18px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 32% 32%, #bff2ff, #31c4ff 68%, #118dc2);
+  border: 2px solid #091322;
+  box-shadow:
+    0 0 0 4px rgba(49, 196, 255, 0.18),
+    0 8px 18px rgba(17, 141, 194, 0.34);
+}
+
+.control-slider::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background:
+    linear-gradient(90deg, rgba(49, 196, 255, 0.92), rgba(82, 230, 164, 0.65)),
+    rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(173, 204, 229, 0.14);
+}
+
+.control-slider::-moz-range-thumb {
+  height: 18px;
+  width: 18px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 32% 32%, #bff2ff, #31c4ff 68%, #118dc2);
+  border: 2px solid #091322;
+  box-shadow:
+    0 0 0 4px rgba(49, 196, 255, 0.18),
+    0 8px 18px rgba(17, 141, 194, 0.34);
+}
+
+textarea,
+input {
+  caret-color: var(--accent-cyan);
+}
+
+::selection {
+  background: rgba(49, 196, 255, 0.25);
+}
